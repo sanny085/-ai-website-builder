@@ -1,0 +1,6 @@
+{
+  "name": "AI Website Builder",
+  "description": "An interactive, beautiful AI-powered website builder that creates fully-featured, multi-page React & Tailwind websites with live high-fidelity previews, editable source code, and custom export options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
